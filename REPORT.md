@@ -3,7 +3,7 @@
 **Student:** Yash Raj | **Roll No.:** 2401010008  
 **Programme:** B.Tech CSE Core, Section D | **Institution:** K.R. Mangalam University  
 **Course:** ENSP355 – AI in Cyber Security | **Assignment 5 — Capstone Lab**  
-**Faculty:** ____________________ | **Colab link:** ____________________
+**Faculty:** Manish Kumar | **Colab link:** Add the share link to the executed notebook here
 
 ## 1. Abstract
 This project demonstrates an educational AI-assisted cybersecurity workflow using synthetic examples. It combines rule-based message screening, a Decision Tree, a small neural network, risk scoring, privacy masking, and human-review recommendations. It is not a production security product.
